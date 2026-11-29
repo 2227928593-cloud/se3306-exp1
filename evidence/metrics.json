@@ -1,0 +1,151 @@
+{
+  "CSR": {
+    "htmlBytes": 363,
+    "sourceHasBody": false,
+    "sameHtmlOnRepeat": true,
+    "runs": [
+      {
+        "fcp": 244,
+        "lcp": 244,
+        "articles": 10,
+        "requests": [
+          "/assets/index-DInBnNPI.js",
+          "/assets/index-DfX4ddRI.css",
+          "/favicon.ico"
+        ]
+      },
+      {
+        "fcp": 32,
+        "lcp": 32,
+        "articles": 10,
+        "requests": [
+          "/assets/index-DInBnNPI.js",
+          "/assets/index-DfX4ddRI.css"
+        ]
+      },
+      {
+        "fcp": 28,
+        "lcp": 28,
+        "articles": 10,
+        "requests": [
+          "/assets/index-DInBnNPI.js",
+          "/assets/index-DfX4ddRI.css"
+        ]
+      },
+      {
+        "fcp": 28,
+        "lcp": 28,
+        "articles": 10,
+        "requests": [
+          "/assets/index-DInBnNPI.js",
+          "/assets/index-DfX4ddRI.css"
+        ]
+      },
+      {
+        "fcp": 32,
+        "lcp": 32,
+        "articles": 10,
+        "requests": [
+          "/assets/index-DInBnNPI.js",
+          "/assets/index-DfX4ddRI.css"
+        ]
+      }
+    ]
+  },
+  "SSR": {
+    "htmlBytes": 1277,
+    "sourceHasBody": true,
+    "sameHtmlOnRepeat": false,
+    "runs": [
+      {
+        "fcp": 32,
+        "lcp": 32,
+        "articles": 10,
+        "requests": [
+          "/style.css",
+          "/favicon.ico"
+        ]
+      },
+      {
+        "fcp": 24,
+        "lcp": 24,
+        "articles": 10,
+        "requests": [
+          "/style.css"
+        ]
+      },
+      {
+        "fcp": 28,
+        "lcp": 28,
+        "articles": 10,
+        "requests": [
+          "/style.css"
+        ]
+      },
+      {
+        "fcp": 24,
+        "lcp": 24,
+        "articles": 10,
+        "requests": [
+          "/style.css"
+        ]
+      },
+      {
+        "fcp": 28,
+        "lcp": 28,
+        "articles": 10,
+        "requests": [
+          "/style.css"
+        ]
+      }
+    ]
+  },
+  "SSG": {
+    "htmlBytes": 1277,
+    "sourceHasBody": true,
+    "sameHtmlOnRepeat": true,
+    "runs": [
+      {
+        "fcp": 28,
+        "lcp": 28,
+        "articles": 10,
+        "requests": [
+          "/style.css",
+          "/favicon.ico"
+        ]
+      },
+      {
+        "fcp": 28,
+        "lcp": 28,
+        "articles": 10,
+        "requests": [
+          "/style.css"
+        ]
+      },
+      {
+        "fcp": 28,
+        "lcp": 28,
+        "articles": 10,
+        "requests": [
+          "/style.css"
+        ]
+      },
+      {
+        "fcp": 28,
+        "lcp": 28,
+        "articles": 10,
+        "requests": [
+          "/style.css"
+        ]
+      },
+      {
+        "fcp": 28,
+        "lcp": 28,
+        "articles": 10,
+        "requests": [
+          "/style.css"
+        ]
+      }
+    ]
+  }
+}
