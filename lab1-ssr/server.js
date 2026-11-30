@@ -13,7 +13,7 @@ app.get('/', (_request, response) => {
 `);
 });
 app.get('/style.css', (_request, response) => {
-  response.sendFile(fileURLToPath(new URL('./style.css', import.meta.url)));
+  response.sendFile(fileURLToPath(new URL('./public/style.css', import.meta.url)));
 });
 const port = Number(process.env.PORT || 3000);
 app.listen(port, () => console.log(`SSR listening on http://localhost:${port}`));
