@@ -36,4 +36,7 @@ Windows 上使用 Chrome 158 Headless、1100 × 940 视口、禁用 HTTP 缓存�
 
 ## 部署
 
-CSR 与 SSG 的 `dist/` 可直接静态托管。SSR 需要 Node 服务，以 `npm ci` 安装后用 `npm start` 启动，并接受平台的 `PORT`。项目提交至课程 Gitee 仓库，线上部署不在本次提交范围。
+CSR 与 SSG 的 `dist/` 可直接静态托管。SSR 需要 Node 服务，以 `npm ci` 安装后用 `npm start` 启动，并接受平台的 `PORT`。
+
+- [CSR 线上演示](https://2227928593-cloud.github.io/se3306-exp1/csr/)
+- [SSG 线上演示](https://2227928593-cloud.github.io/se3306-exp1/ssg/)
